@@ -1,0 +1,19 @@
+<table class="table-style">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Class</th>
+        </tr>
+    </thead>
+    <tbody>
+        @for(e of employee ; track e){
+
+            <tr>
+                <td>{{e.name}}</td>
+                <td>{{e.age}}</td>
+                <td>{{e.class}}</td>
+            </tr>
+        }
+    </tbody>
+</table>

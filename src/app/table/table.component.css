@@ -1,0 +1,35 @@
+.table-style {
+
+    width: 100%;
+    border-collapse:collapse;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+
+}
+
+
+.table-style th,
+.table-style td {
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    text-align: left;
+
+}
+
+.table-style thead{
+
+    background-color: #333;
+    color: #fff;
+}
+
+
+.table-style tbody tr:nth-child(even) {
+  background-color: #f3f3f3;
+}
+
+
+.table-style tbody tr:hover {
+  background-color: #ddd;
+}
+
+

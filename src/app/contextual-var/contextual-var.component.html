@@ -1,0 +1,25 @@
+<p>For indexing you have to use $index</p>
+
+
+<!-- @if($last || $first ){
+
+<h1 style="background: red;">User :{{$index}} Name :{{user}}</h1>
+}
+
+@else{
+<h1>User :{{$index}} Name :{{user}}</h1>
+} -->
+
+
+@for( user of users ; track user){
+@if($even){
+    <h1 style="background-color: red;">User :{{$index}} Name :{{user}}</h1>
+    }
+    @else{
+        <h1 style="background-color: rgb(122, 39, 161);">User :{{$index}} Name :{{user}}</h1>
+    }
+
+    <h1>{{$count}} </h1>
+}
+
+

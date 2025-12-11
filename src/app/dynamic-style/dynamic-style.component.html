@@ -1,0 +1,8 @@
+<p>dynamic-style works!</p>
+<!-- This is how dynamic styling works -->
+<h1 [style.background-Color]="bgColor" [style.font-size]="fontsize">Heading Rupesh</h1>
+
+
+<h1 [style.font-size]="zoom ? bigHeading:smallHeading" [style.background-color]="bgColor">I am Heading</h1>
+
+<button (click)="toggle()">Toggle Heading</button>
